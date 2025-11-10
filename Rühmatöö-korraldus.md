@@ -12,3 +12,6 @@ Selles wikis kajastame meie rühmatöö korraldust, kokkuleppeid ja tekkinud pro
 * Pakub välja häid ideid ja lahendusi. 
 * On avatud tagasisidele ja parandusettepanekutele. 
 * Kui rühmaliige ei saa kokkulepitud ajal osaleda annab ta sellest teistele teada.
+
+## Probleemid
+Siia saab esitada rühmtöö käigus tekkinud probleemid ja soovil võib lisada ka lahenduse või ettepaneku.
