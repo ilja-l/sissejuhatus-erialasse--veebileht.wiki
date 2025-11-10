@@ -1,0 +1,2 @@
+Meie veebisait on interaktiivne kunstigalerii, mis keskendub maalidele ja rõhutab traditsioonilise kunsti alase hariva teabe jagamist.
+Veebisait on loodud minimalistliku disainiga, et mitte juhtida tähelepanu eemale eksponeeritud kunstiteostelt.
