@@ -14,4 +14,4 @@ Selles wikis kajastame meie rühmatöö korraldust, kokkuleppeid ja tekkinud pro
 * Kui rühmaliige ei saa kokkulepitud ajal osaleda annab ta sellest teistele teada.
 
 ## Probleemid
-Siia saab esitada rühmtöö käigus tekkinud probleemid ja soovil võib lisada ka lahenduse või ettepaneku.
+Siia saab esitada rühmtöö käigus tekkinud probleemid ja soovi korral võib lisada ka lahenduse või ettepaneku.
