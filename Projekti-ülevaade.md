@@ -15,6 +15,8 @@ Veebilehe eesmärk on anda kasutajale kiire ja visuaalne ülevaade stiilide tunn
 
 ## Tööjaotus
 Viktorija Korjagina- Kujundas veebilehe, kirjutas CSS-i ja HTML-i
+
 Marta Meriloo- Pani leheküljed kokku, kirjutas HTML-i
+
 Ilja Mati Ledenjov- Lõi GitHubis repositooriumi 
 
