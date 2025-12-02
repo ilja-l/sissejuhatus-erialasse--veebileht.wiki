@@ -1,2 +1,2 @@
-# Projekti nimi
+## Projekti nimi
 Kunstiuurija veebileht
